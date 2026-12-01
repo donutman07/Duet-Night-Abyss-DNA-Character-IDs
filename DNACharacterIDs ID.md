@@ -26,10 +26,12 @@
 | 3103 | 017 | Yale and Oliver | Yeer |
 | 3201 | 006 | Hellfire | Haier, Haierfa |
 | 3202 | 014 | Camilla | Kami, Kamila |
+| 3203 | 028 | Katya | Kajia |
 | 3301 | 024 | Margie | Maer, Maerjie |
 | 4101 | 007 | Lisebell (Old) | Baonu |
 | 4101 | 020 | Rhythm | Lise  |
 | 4102 | 029 | Zhiliu | Zhiliu |
+| 4103 | 039 | SpLise |
 | 4201 | 008 | Yuming | Yuming |
 | 4202 | 012 | Randy | Landi |
 | 4301 | 009 | Sibylle | Xibi, Xibier |
@@ -44,8 +46,6 @@
 | ???? | 013 | Moying | Moying |
 | ???? | 022 | ??? | Jiaohuang  |
 | ???? | 027 | | |
-| 3203 | 028 | Katya | Kajia |
-| ???? | 039 | SpLise |
 | ???? | ??? | Tal | Taer | 
 | ???? | ??? | Seth | Saite |
 | ???? | ??? | Vergilius | Weiji, Weijier |
