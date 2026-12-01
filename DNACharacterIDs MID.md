@@ -30,7 +30,7 @@
 | 025 | 1103 | Phantasio | Tuosi, Tuosika |
 | 026 | 5401 | Daphne | Dafu, Dafunie |
 | 027 | ???? | | |
-| 028 | ???? | Katya | Kajia |
+| 028 | 3203 | Katya | Kajia |
 | 029 | 4102 | Zhiliu | Zhiliu |
 | 030 | 1503 | Kezhou | Kezhou |
 | 031 | 1502 | Lady Nifle | Nifu, Nifuer |
