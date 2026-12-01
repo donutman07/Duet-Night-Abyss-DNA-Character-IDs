@@ -15,6 +15,7 @@
 | 1505 | 037 | Lizi | Lizi, SpBaonu |
 | 1601 | ??? | Phoxhunter (Lumino) | Nvzhu |
 | 1801 | 019 | Fina | Feina |
+| 1802 | 040 | Yidai | Yidai |
 | 2101 | 005 | Rebecca | Shuimu |
 | 2102 | 035 | Ada | Eve, Yvaine |
 | 2103 | 039 | Eleutheria | Ailiu |
