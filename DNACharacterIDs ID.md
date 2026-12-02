@@ -7,7 +7,7 @@
 | 1103 | 025 | Phantasio | Tuosi, Tuosika |
 | 1104 | 033 | Mr Qiu | Qiuxian, Qiu |
 | 1201 | ??? | Phoxhunter (Umbro) | Nvzhu |
-| 1202 | ??? | Falsi | Falu |
+| 1202 | 036 | Falsi | Falu |
 | 1501 | 007 | Lisbell | Baonu |
 | 1502 | 031 | Lady Nifle | Nifu, Nifuer |
 | 1503 | 030 | Kezhou | Kezhou |
@@ -19,7 +19,7 @@
 | 2101 | 005 | Rebecca | Shuimu |
 | 2102 | 035 | Ada | Eve, Yvaine |
 | 2103 | 039 | Eleutheria | Ailiu |
-| 2201 | ??? | Phoxhunter (Hydro) | WEita |
+| 2201 | ??? | Phoxhunter (Hydro) | Weita |
 | 2301 | 004 | Tabethe | Zhangyu |
 | 2401 | 015 | Fushu | Baiheng |
 | 3101 | 011 | Lynn | Linen |
