@@ -38,15 +38,14 @@
 | 033 | 1104 | Mr Qiu | Qiuxian, Qiu |
 | 034 | 5402 | Lirico | Lilikou |
 | 035 | 2102 | Ada | Eve, Yvaine |
-| 036 | ???? | | | 
+| 036 | 1202 | Falsi | Falu | 
 | 037 | 1505 | Lizi | Lizi, SpBaonu |
-| 039 | ???? | SpLise |
+| 039 | 4103 | Rhythm SP | SpLise |
 | 039 | 2103 | Eleutheria (Old) | Ailiu |
 | 040 | 1802 | Idylle | Yidai |
 | ??? | 1601 | Phoxhunter (Lumino) | Nvzhu |
 | ??? | 1201 | Phoxhunter (Umbro) | Nvzhu |
 | ??? | 1202 | Falsi | Falu |
-| ??? | ???? | Eleutheria | ??? |
 | ??? | ???? | Tal | Taer | 
 | ??? | ???? | Seth | Saite |
 | ??? | ???? | Vergilius | Weiji, Weijier |
