@@ -41,6 +41,8 @@
 | 036 | ???? | | | 
 | 037 | 1505 | Lizi | Lizi, SpBaonu |
 | 039 | ???? | SpLise |
+| 039 | 2103 | Eleutheria (Old) | Ailiu |
+| 040 | 1802 | Idylle | Yidai |
 | ??? | 1601 | Phoxhunter (Lumino) | Nvzhu |
 | ??? | 1201 | Phoxhunter (Umbro) | Nvzhu |
 | ??? | 1202 | Falsi | Falu |
